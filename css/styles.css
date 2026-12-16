@@ -1,0 +1,34 @@
+:root{color-scheme:dark;--gold:#c5a467;--panel:#17243b;--ink:#e7e9ef}*{box-sizing:border-box}body{margin:0;background:#080d19;color:var(--ink);font:16px/1.65 system-ui,sans-serif}header,footer{text-align:center;padding:2rem 1rem;border-bottom:1px solid #554b38}header p,footer,.muted{color:#aebbd0}header p{margin:.4rem 0}.brand,h1,h2{font-family:Georgia,serif;color:var(--gold)}.brand{font-size:clamp(1.5rem,4vw,2.6rem);text-decoration:none}main{max-width:1050px;margin:auto;padding:2rem 1rem 4rem}h1{line-height:1.2}a{color:var(--gold)}a:focus-visible{outline:3px solid #55c5df;outline-offset:4px}.gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,245px),1fr));gap:1.2rem}.card{display:block;background:var(--panel);border:1px solid var(--gold);border-radius:8px;overflow:hidden;text-decoration:none;color:var(--ink)}.card:hover{border-color:#55c5df}.details{padding:1.2rem}.art{display:grid;place-content:center;text-align:center;min-height:220px;background:radial-gradient(ellipse,#263955,#10192a 70%);color:var(--gold);letter-spacing:.15em;font-size:.75rem}.art span{font-size:3rem;letter-spacing:0}.art img{width:100%;height:100%;object-fit:cover}.rating{font-size:1.5rem;color:var(--gold);font-weight:bold}.profile{max-width:760px;margin:1.5rem auto}.profile .art{min-height:260px;border:1px solid var(--gold);border-radius:8px}.guide{white-space:pre-wrap;overflow-wrap:anywhere;background:var(--panel);padding:clamp(1rem,4vw,2rem);border-radius:8px}nav{display:flex;justify-content:space-between;gap:1rem;margin-top:2rem}footer{border-top:1px solid #554b38;border-bottom:0;font-size:.8rem}
+
+/* Milestone 2: readable, fully visible profiles */
+.profile-header{margin:1.25rem 0 2rem;background:var(--panel);border:1px solid var(--gold);border-radius:8px;overflow:hidden}
+.profile-header .art{border:0;border-radius:0;min-height:260px}
+.profile-details{padding:clamp(1rem,4vw,2rem)}
+.profile-details h1{margin:0 0 .5rem}
+.profile-details p{margin:.5rem 0 0}
+.classification{font-weight:600}
+.qualities{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:1rem;margin:1.5rem 0}
+.profile-panel{background:var(--panel);border-radius:8px;padding:1.25rem;margin:1rem 0;overflow-wrap:anywhere}
+.qualities .profile-panel{margin:0}
+.profile-panel h2{margin:0 0 .75rem;font-size:1.25rem}
+.profile-panel ul{margin:0;padding-left:1.4rem}
+.profile-panel li+li{margin-top:.5rem}
+.pros h2{color:#86efac}.cons h2{color:#fca5a5}
+.supplemental-text{white-space:pre-wrap;margin:0}
+.guide{line-height:1.85;tab-size:2;font-size:1.05rem}
+.profile nav a:last-child:not(:first-child){margin-left:auto}
+
+/* Milestone 3: galactic matchmaking visual identity */
+body{background:radial-gradient(ellipse at 50% 0%,#20304a 0,transparent 55%),#080d19;min-height:100vh}
+header{background:linear-gradient(120deg,#101b2e,#080d19);border-bottom:1px solid var(--gold);padding:2.7rem 1rem}
+.brand{letter-spacing:.035em;text-shadow:0 0 24px #c5a46733}
+.gallery{gap:1.5rem}.card{border-color:var(--accent,var(--gold));background:linear-gradient(150deg,#1c2a40,#10192a);box-shadow:0 8px 24px #0005;transition:transform .2s,box-shadow .2s,border-color .2s}
+.card:hover{transform:translateY(-4px);border-color:var(--accent,var(--gold));box-shadow:0 10px 30px #0009}
+.card .art{aspect-ratio:3/4;min-height:0;display:grid;place-content:stretch;align-content:center;overflow:hidden;border-bottom:2px solid var(--accent,var(--gold))}
+.art img{display:block;min-width:0;object-fit:cover}.card .art:has(img){align-content:stretch}.card .art img{height:100%;width:100%;object-fit:cover}
+.details h2{margin:0 0 .6rem;font-size:1.4rem}.details p:last-child{border-top:1px solid #ffffff20;padding-top:.8rem;color:var(--accent,var(--gold));margin-bottom:0}
+.profile{max-width:850px}.profile-header{border-color:var(--accent,var(--gold));background:linear-gradient(135deg,#1c2a40,#10192a)}
+.profile-header .art{aspect-ratio:16/9;min-height:0;display:grid;place-content:stretch;align-content:center;overflow:hidden}.profile-header .art:has(img){align-content:stretch}.profile-header .art img{object-fit:contain;background:#10192a}
+.profile .rating,.card .rating{color:var(--accent,var(--gold))}.profile-panel,.guide{border:1px solid #ffffff16;background:#142034}.guide{display:flow-root;line-height:1.9}.guide-image{width:min(35%,220px);margin:.65rem 1.25rem .75rem 0;float:left;white-space:normal}.guide-image.right{float:right;margin:.65rem 0 .75rem 1.25rem}.guide-image img{display:block;width:100%;height:auto;border:1px solid var(--accent,var(--gold));border-radius:6px}.profile nav a,.profile>a{display:inline-block;border:1px solid #776443;padding:.55rem .85rem;border-radius:5px;text-decoration:none}.profile nav{flex-wrap:wrap}.profile nav a:hover,.profile>a:hover{background:#263955}
+@media(max-width:560px){.guide-image,.guide-image.right{float:none;width:min(80%,240px);margin:1rem auto}.profile-header .art{aspect-ratio:4/3}}
+@media(prefers-reduced-motion:reduce){.card{transition:none}.card:hover{transform:none}}

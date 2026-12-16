@@ -1,0 +1,35 @@
+{
+  "id": "muaat",
+  "name": "Embers of Muaat",
+  "artwork": "assets/factions/muaat/MUAAT.webp",
+  "primaryRating": "5/10",
+  "ratingBlurb": "A Flash in the Pan",
+  "classification": null,
+  "originalGuide": "\tEMBERS OF MUAAT GUYS I WAS SO WRONG ABOUT EMBERS OF MUAAT i so desperately want to enter a relationship with a member of the embers of muatt but theres only one problem IT WOULD BE THE MOST DRAMATIC SADDEST LOVE STORY SINCE LIKE THE DAWN OF TIME \n\nso like... the gashlai created these suits for interstellar travel and hanging out not on their planet but the PROBLEM IS that GASHLAIS LOVE LANGUAGES ARE PHYSICAL TOUCH AND QUALITY TIME AND THE SUITS ISOLATE THEM FROM EACHOTHER AND SO IF THEYRE OFF WORLD FOR TOO LONG THEY GET REALLY SAD AND DEPRESSED which is so heartbreaking to me like oh my gosh. \n\nAnd theyre like actively going out to try and make friends from other cultures but it hurts so much to do so and oh my gosh the fanfiction writes itself and they even have the dark tortured past to boot. guys you wanna be with a muatt? \n\nPrepare to have your heart broken as you are forever just out of reach of the one you truly love. its beautiful its symbollic. Or find a way to develop a suit that lets you live on their home world \n\nUNLESS. Unless you find a mahact gene sorcerer that is willing to work with you (presumably due to a prior relationship or in exchange for some pretty terrible stuff) they can either modify the genetics of the Gashlai to let them live outside the suit or modify YOU to live inside their home world. \n\nRANKING - 5/10 practically 9/10 for the plot",
+  "additionalRatings": ["9/10 for the plot"],
+  "pros": [
+    "Looking for interspecies frienship",
+    "Their love languages are physical touch and quality time"
+  ],
+  "cons": [
+    "Their love languages are physical touch and quality time",
+    "On a violent revenge streak (reasonably so)"
+],
+  "loreTidbits": [],
+  "datingTips": null,
+  "themeColor": "#e78c65",
+  "guideImages": [
+  {
+    "image": "assets/factions/muaat/MuaatHeroP.webp",
+    "afterParagraph": 5,
+    "alignment": "right"  
+  }, 
+  {
+    "image": "assets/factions/muaat/MuaatCommanderP.webp",
+    "afterParagraph": 2,
+    "alignment": "left"
+
+  }
+  
+  ]
+}

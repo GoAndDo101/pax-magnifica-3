@@ -1,0 +1,27 @@
+{
+  "id": "saar",
+  "name": "Clan of Saar",
+  "artwork": "assets/factions/saar/SAAR.webp",
+  "primaryRating": "9/10",
+  "ratingBlurb": "'FAMILY' - Vin Diesel probably",
+  "classification": null,
+  "originalGuide": "\tOh my gosh yes yes yes i love my puppy dog boys and i swear im not a furry (no disrespect to those who are) but MAN do i love the Saar. You are in for a real treat with these guys (no pun intended) \n\n\tAfter YEARS and years of hardship and being enslaved and just treated not great by the entire rest of the Galaxy these guys all simultaneously woke up one day and fricked off to an asteroid in the middle of nowhere. Pretty cool right? They are DEDICATED and LOVE TRAVELING and get through HARD THINGS and will TREAT YOU RIGHT. \n\n\tSorry im very passionate about these guys. Theyve been abused and mistreated for so long and they deserve so much more. Honestly if you side with them in their quest to free their brethren and specifically screw over the sardakk norr then youre golden.\n\n\tId say the number one thing to keep in mind is cultural integration. After all, as the saying goes, “All Saar is one Saar.” Anytime one Saar meets another Saar theyre instantly family, you presumably are a human in this scenario so you might need to do a gimli legolas thing where you become brothers or whatever on the field of battle and get so tight you eventually become one of them and go to elf heaven or whatever. \n\n\tI lost the plot with my metaphor hold on. \n\n\tOh yeah, I imagine if you gain the trust and respect of one Saar and they invite you home you got the trust and respect of all of them, then you can find the most compatible Dog thing for you and go on your merry way freeing the oppressed and singing songs around the campfire on an asteroid outer wilds style. \n\n\tOverall Rating - 9/10 honestly might even bump it up to 10. If you get your foot in the door i see no downsides. ",
+  "additionalRatings": [],
+  "pros": ["Big on family","Love travelling"],
+  "cons": ["kinda freaky lookin? par for the course tho", "furry accusations"],
+  "loreTidbits": [],
+  "datingTips": null,
+  "themeColor": "#d4b77b",
+  "guideImages": [
+  {
+    "image": "assets/factions/saar/SaarAgentP.webp",
+    "afterParagraph": 1,
+    "alignment": "left"
+  },
+  {
+    "image": "assets/factions/saar/SaarHeroP.webp",
+    "afterParagraph": 3,
+    "alignment": "right"
+  }
+]
+}

@@ -1,0 +1,33 @@
+{
+  "id": "naalu",
+  "name": "The Naalu Collective",
+  "artwork": "assets/factions/naalu/NAALU.webp",
+  "primaryRating": "4/10",
+  "ratingBlurb": "Not like anything I can say will stop you.",
+  "classification": null,
+  "originalGuide": "\tOkay so you want to date the hot snake lady. There’s an interesting dynamic here because if you can get them to cooperate with you then you are IN for a GENUINELY fantastic relationship. The lack of infighting among the Druaa comes from their advanced form of telepathic communication that allows for superior emotional and intellectual communication\n\nBut the problem is they are VERY gatekeepy and REALLY REALLY want to lie to you and REALLY like manipulating. Like you are a lesser and they WANT you to know it So there’s two main avenues I suggest If you want to date someone from druaa itself you gotta get really lucky and essentially become a weeaboo for the snitties. You can’t questions their origins and you must view yourself as inferior and they might keep you as a pet \n\nThe two better options are 1. to join the council keleres. The agents deployed to the keleres generally tend to cooperate with their friends from other species (probably for manipulative purposes but whatever) might make some good connections and start something there. The OTHER option is significantly more dangerous. You can find a Druaa rebel. Word has been spreading around that Druaa aren’t actually FROM DRUAA but actually from the garbage planet nearby who’s name I can’t remember.\n\nAny off-worlders who look too deep into this end up mysteriously dead BUT someone is out there trying to reveal the truth about the Druaa. Most likely, a rebel faction of Druaa using some kinda counter telepathy to keep themselves from being discovered. So if you find a rebel Druaa there’s a good chance they will be much more open and honest which means you can have all the benefits of the superior telepathic communication and their dommy mommy build WITHOUT the drawbacks of being with a hyper intelligent telepathic manipulator. BUT You will be hunted down by the deep snate of the rest of your existence. \n\nRANKING - 9/10 with a rebel, 4/10 otherwise",
+  "additionalRatings": ["9/10 if you can get a rebel working"],
+  "pros": [
+    "effective emotional communication",
+    "HUMMUNAHHUMMUNAHBOWOWOWOW"
+  ],
+  "cons": [
+    "super racist",
+    "very maniupulative"
+],
+  "loreTidbits": [],
+  "datingTips": null,
+  "themeColor": "#78b9a0",
+  "guideImages": [
+  {
+    "image": "assets/factions/naalu/NaaluCommanderP.webp",
+    "afterParagraph": 2,
+    "alignment": "left"
+  },
+  {
+    "image": "assets/factions/naalu/NaaluAgentP.webp",
+    "afterParagraph": 4,
+    "alignment": "right"
+  }
+]
+}

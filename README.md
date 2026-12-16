@@ -1,0 +1,9 @@
+# Milestone 2 — Complete dating guides
+Extract into a new folder (keep your Milestone 1 backup). Open the project in VS Code and use Live Server on index.html, or run `python -m http.server 8000` and open http://localhost:8000.
+
+The original faction JSON files are unchanged. Profiles display the full original guide immediately. Empty supplemental sections are hidden. To add content, edit the existing JSON fields: `classification` and `ratingBlurb` are strings; `pros`, `cons`, `loreTidbits`, and `additionalRatings` are arrays of strings; `datingTips` is a string or null. Additional ratings can include their conditions in the same string. No primary ratings were invented.
+
+Test: open all three profiles, check the full guide, return to gallery, try previous/next and browser back, resize the browser. Temporarily add a string to `pros` and refresh; remove it and refresh to verify the section disappears. Artwork remains placeholder-only until Milestone 3.
+
+## Milestone 3 artwork setup
+Artwork is not bundled: download the original faction illustration and cropped leader illustrations from your preferred source. Suggested sources: https://ti4lookup.com/ and https://github.com/M3dnar/ti4-faction-reference (community resources; verify each image). Save locally under assets/factions/<id>/, e.g. portrait.webp, agent.webp, commander.webp, hero.webp. Use the actual file extension in JSON. Set artwork to assets/factions/naalu/portrait.webp. Set guideImages to an array of objects, e.g. [{"image":"assets/factions/naalu/agent.webp","afterParagraph":2,"alignment":"left","alt":"Naalu agent"}]. Paragraph numbering starts at 1 and counts nonempty newline-separated text blocks. Missing images are omitted; missing main art retains the placeholder. themeColor accepts a six-digit hex color. Verify artwork rights before public distribution. Existing original guides and ratings are unchanged.
